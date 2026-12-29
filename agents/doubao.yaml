@@ -1,0 +1,7 @@
+interface:
+  display_name: "GGB 文件生成"
+  short_description: "用代码把作图与函数生成 GeoGebra .ggb 文件"
+  default_prompt: "使用 $geogebra-ggb-generator 用代码把作图需求生成 GeoGebra .ggb 文件"
+
+policy:
+  allow_implicit_invocation: true

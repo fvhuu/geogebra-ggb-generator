@@ -1,0 +1,46 @@
+{
+  "title": "二次函数与顶点",
+  "view": {
+    "window": [
+      -6,
+      6,
+      -6,
+      6
+    ],
+    "grid": true,
+    "axes": true
+  },
+  "steps": [
+    {
+      "label": "f",
+      "value": "x^2 - 2x - 3",
+      "kind": "function",
+      "color": "#1565c0",
+      "thickness": 6
+    },
+    {
+      "label": "V",
+      "value": "(1, -4)",
+      "color": "#e53935",
+      "pointSize": 7
+    },
+    {
+      "label": "A",
+      "value": "(-1, 0)",
+      "color": "#43a047"
+    },
+    {
+      "label": "B",
+      "value": "(3, 0)",
+      "color": "#43a047"
+    },
+    {
+      "label": "t1",
+      "cmd": "Text",
+      "args": [
+        "\"顶点 (1, -4)\"",
+        "(1.4, -3.6)"
+      ]
+    }
+  ]
+}

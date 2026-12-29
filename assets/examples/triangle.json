@@ -1,0 +1,17 @@
+{
+  "title": "三角形与圆",
+  "view": {"window": [-4, 8, -3, 7], "grid": false, "axes": true},
+  "steps": [
+    {"label": "A", "value": "(0, 0)"},
+    {"label": "B", "value": "(6, 0)"},
+    {"label": "C", "value": "(2, 4)"},
+    {"label": "tri", "cmd": "Polygon", "args": ["A", "B", "C"], "color": "#26a69a"},
+    {"label": "circ", "cmd": "Circle", "args": ["A", "B", "C"], "color": "#ef6c00"},
+    {"label": "m", "cmd": "Midpoint", "args": ["A", "B"], "color": "#ab47bc"},
+    {"label": "med", "cmd": "Segment", "args": ["C", "m"], "color": "#ab47bc"},
+    {"label": "perp", "cmd": "PerpendicularBisector", "args": ["A", "B"], "color": "#78909c"},
+    {"label": "ang", "cmd": "Angle", "args": ["B", "A", "C"]},
+    {"label": "area", "cmd": "Area", "args": ["tri"]},
+    {"label": "t1", "cmd": "Text", "args": ["\"面积 = \" + area", "(3.4, 1.2)"]}
+  ]
+}

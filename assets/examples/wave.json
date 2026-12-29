@@ -1,0 +1,65 @@
+{
+  "title": "滑块与正弦波",
+  "view": {
+    "window": [
+      -2,
+      8,
+      -3,
+      3
+    ],
+    "grid": true,
+    "axes": true
+  },
+  "steps": [
+    {
+      "label": "a",
+      "value": "1",
+      "slider": {
+        "min": 0,
+        "max": 2,
+        "step": 0.1,
+        "x": 80,
+        "y": 60,
+        "width": 280
+      }
+    },
+    {
+      "label": "b",
+      "value": "1",
+      "slider": {
+        "min": 0.5,
+        "max": 3,
+        "step": 0.1,
+        "x": 80,
+        "y": 110,
+        "width": 280
+      }
+    },
+    {
+      "label": "f",
+      "value": "a * sin(b * x)",
+      "kind": "function",
+      "color": "#1e88e5",
+      "thickness": 6
+    },
+    {
+      "label": "g",
+      "value": "cos(x)",
+      "kind": "function",
+      "color": "#e53935"
+    },
+    {
+      "label": "O",
+      "value": "(0, 0)",
+      "showLabel": false
+    },
+    {
+      "label": "t1",
+      "cmd": "Text",
+      "args": [
+        "\"f(x) = a·sin(b·x)\"",
+        "(0.3, 2.3)"
+      ]
+    }
+  ]
+}
