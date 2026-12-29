@@ -61,6 +61,17 @@ EOF
 - 不支持：结果数量不定的命令（Root/Extremum/Tangent 等）、CAS（Derivative/Integral/Solve）、3D、统计/概率、对线段/多边形/圆的变换、读取或修改已有 `.ggb`。
 - 实现细节与完整命令表见 [references/spec.md](references/spec.md)。
 
+## MCP 服务器版（`mcp/` 目录）
+
+同仓库的 `mcp/` 目录提供一个零依赖的 MCP（Model Context Protocol）服务器 `geogebra-ggb-mcp`，让 Claude Code / Codex / Cursor 等 AI 助手直接调用 `ggb_create` / `ggb_validate` / `ggb_inspect` / `ggb_examples` 四个工具生成 `.ggb`：
+
+```bash
+pip install "git+https://github.com/fvhuu/geogebra-ggb-generator#subdirectory=mcp"
+geogebra-ggb-mcp        # 启动 stdio MCP 服务器，也可用 build / validate / inspect / examples 子命令
+```
+
+详见 [mcp/README.md](mcp/README.md)。
+
 ## 许可
 
 [MIT](LICENSE)

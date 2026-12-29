@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geogebra-ggb-mcp"
+version = "0.1.0"
+description = "零依赖的 GeoGebra .ggb 生成 MCP 服务器：把 JSON 作图规格离线编译为 GeoGebra 原生文件"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "fvhuu" }]
+keywords = ["geogebra", "mcp", "model-context-protocol", "ggb", "math", "education"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Education",
+]
+dependencies = []
+
+[project.scripts]
+geogebra-ggb-mcp = "ggb_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/fvhuu/geogebra-ggb-generator/tree/main/mcp"
+
+[tool.setuptools]
+packages = ["ggb_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
